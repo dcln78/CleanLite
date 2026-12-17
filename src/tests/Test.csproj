@@ -1,0 +1,4 @@
+<Project Sdk="Microsoft.NET.Sdk">
+<PropertyGroup><TargetFramework>net10.0-windows</TargetFramework><OutputType>Exe</OutputType><ImplicitUsings>enable</ImplicitUsings><Nullable>enable</Nullable><UseWPF>true</UseWPF><NuGetAudit>false</NuGetAudit></PropertyGroup>
+<ItemGroup><Compile Include="../Scan.cs;../NativeFile.cs;../Recycle.cs" /></ItemGroup>
+</Project>
